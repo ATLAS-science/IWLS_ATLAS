@@ -1,6 +1,6 @@
 # IWLS Authors Atlas
 
-**Open the atlas: https://zebozebo702.github.io/IWLS_ATLAS/**
+**Open the atlas: https://atlas-science.github.io/IWLS_ATLAS/**
 
 A map of the people of the **International Workshop on Logic & Synthesis (IWLS)**.
 
@@ -82,7 +82,7 @@ a pull request that adds a line to `data/people.yaml`.
 ## One of several conference atlases
 
 This atlas is built with the same tools and the same data format as the
-[IWSBP Authors Atlas](https://github.com/ZeboZebo702/IWSBP_Atlas). Every build also writes
+[IWSBP Authors Atlas](https://github.com/ATLAS-science/IWSBP_Atlas). Every build also writes
 [`docs/exchange.json`](docs/exchange.json) in the shared format described in
 [`CONFERENCE-ATLAS.md`](CONFERENCE-ATLAS.md), so that a combined atlas can follow one person
 across conferences.
