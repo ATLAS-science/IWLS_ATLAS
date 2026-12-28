@@ -119,3 +119,5 @@ The same method is used for an atlas of the authors of the IEEE Symposium on Com
 The page counts visits with [GoatCounter](https://www.goatcounter.com/). It sets no cookies and
 stores no personal data: only the page, the site a visitor came from, the country, the browser
 and the screen size.
+To tell people from robots, it also notes, once per visit, that the visitor moved about the page, stayed for a minute
+or opened an author's card. It never notes which author, nor what was typed.
